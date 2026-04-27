@@ -1,4 +1,83 @@
-        Linux kernel release 4.x <http://kernel.org/>
+
+
+
+
+INSTRUCTIONS: 1. USE A LINUX DISTRIBUTION UBUNTU 20 OR 18/ WSL
+2. DOWNLOAD A TOOLCHAIN ​​(COMPILER) FOR ARM AND NOT ARM64*
+3. CLONE THE REPOSITORY AND ENTER THE KERNEL ROOT
+4. WITHIN THE ROOT, EXPORT THE TOOLCHAIN
+5. TYPE make malta_defconfig and wait for the .config file to be created
+6. TYPE make -j$(nproc) and wait until it finishes
+7. If successful, zImage should appear in arch/arm/boot/ take this file and place it inside a boot.img extracted from the device.
+
+I forgot how to do it.
+
+8. With the zImage in hand, move it inside an extracted boot.img and replace the file called kernel with it (zImage), but also call it kernel.
+
+9. Repackage the image again and test.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Linux kernel release 4.x <http://kernel.org/>
 
 These are the release notes for Linux version 4.  Read them carefully,
 as they tell you what this is all about, explain how to install the
